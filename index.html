@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM attributes & properties</title>
+    <style>
+      div {
+        margin: 20px;
+
+        width: 40%;
+        margin: auto;
+        text-align: center;
+      }
+      #profileImage {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <a id="myLink" href="https://www.google.com" target="_blank">Visit Google</a
+    ><br />
+
+    <img src="#" id="image" /><br />
+    <img src="#" id="secondImage" alt="second image" /><br />
+
+    <input type="text" id="username" placeholder="Enter username" />
+
+    <button id="buttonTest" disabled>Click Me!</button><br />
+
+    <input
+      type="text"
+      id="name"
+      class="form-control"
+      placeholder="Enter your Name"
+    />
+
+    <div>
+      <img id="profileImage" src="./profleImage.jpg" alt="My Image" />
+      <h2 id="userName">Muhammad Kashif</h2>
+      <input id="email" type="text" value="1234@gmail.com" />
+      <p id="accountStatus">Account is Deactivated</p>
+      <a id="profileLink" href="#">Profile Link</a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
