@@ -47,3 +47,5 @@ console.log(profileImage.attributes);
 console.log(profileImage.attributes.length);
 console.log(email.value);
 console.log(email.getAttribute("value"));
+profileLink.removeAttribute("href");
+console.log(profileLink.attributes);
